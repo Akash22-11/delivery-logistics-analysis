@@ -56,6 +56,7 @@
 - Saved to `data/processed/delivery_features.csv` (25,000 x 22 cols).
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 5 + 6 — Section 6: Univariate Analysis (2026-11-12)
 - Built all five questions (6.1-6.5) with one chart each + interpretation.
 - **Q1 cost:** median 867.5, mean 864.9, skew = 0.001 -> **symmetric, NOT right-skewed**.
