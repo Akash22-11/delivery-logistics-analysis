@@ -64,6 +64,7 @@
 - Fixed a bug where mean was printed as median (4.00 -> correct 3.67).
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 7 — Section 7: Bivariate Analysis (2026-11-12)
 - Built all five questions (7.1-7.5) with one chart each + interpretation.
 - **7.1 partner:** late rate 19.8-22.4% (2.6 pp), fail rate 4.4-5.9% (1.5 pp),
@@ -77,6 +78,7 @@
 - **7.5 cost vs distance:** r = 0.991 overall and per region, slope = 5.00 INR/km identically
   across regions -> **near-perfect correlation**, cost ~ base + 5.0 x distance.
 - Notebook executes top-to-bottom with zero errors.
+
 
 ## TASK 8 — Section 8: Multivariate Analysis (2026-11-12)
 - Built both questions with heatmaps.
