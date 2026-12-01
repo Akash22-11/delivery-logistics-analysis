@@ -73,7 +73,6 @@ delivery-logistics-analysis/
 │   └── sec10_verify.py                     # Standalone verification script for Section 10
 └── README.md
 ```
-
 ---
 
 ## Notebook Sections
