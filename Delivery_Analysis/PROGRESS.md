@@ -16,6 +16,7 @@
 - Output verified: both columns are now `int64` with values 0-24 (head shows 2, 6, 8, 9, 10, 16).
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 2 — Section 3: Data Quality Audit (2026-11-12)
 - Inspect-only: no fixes applied. Sections 3.1-3.7 run the checks; 3.8 is the issue table.
 - Findings (all match the known issues):
