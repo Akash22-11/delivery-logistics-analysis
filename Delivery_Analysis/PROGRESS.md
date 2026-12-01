@@ -7,6 +7,7 @@
   Markdown section headers and one intro cell. Zero analysis code.
 - Verified: notebook is valid JSON and executes top-to-bottom with no errors (nbclient).
 
+
 ## TASK 1 — Section 2: Data Loading (2026-11-12)
 - Added imports + plotting theme cell (consistent seaborn style, 10-colour palette).
 - Added Markdown cell explaining why timestamp parsing was needed (epoch ns field = hours).
