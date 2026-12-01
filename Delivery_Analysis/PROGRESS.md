@@ -46,6 +46,7 @@
 - Saved to `data/processed/delivery_clean.csv` (25,000 x 16 cols).
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 4 — Section 5: Feature Engineering (2026-11-12)
 - Created `time_deviation_hours`, `cost_per_km`, `cost_per_kg`, `speed_kmph` (NaN on
   zero_time_flag rows), `weight_tier` (light/medium/heavy at 10/20 kg), `distance_band`
