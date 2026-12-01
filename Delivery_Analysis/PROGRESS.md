@@ -34,6 +34,7 @@
 - Issue table written to the notebook with rows affected and proposed fixes.
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 3 — Section 4: Data Cleaning (2026-11-12)
 - Applied all decisions from the Section 3 table. Nothing dropped except `delivery_id`.
 - Dropped `delivery_id`, reset to a clean 0-based integer index.
