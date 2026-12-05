@@ -18,7 +18,6 @@ This notebook performs a complete exploratory data analysis of a last-mile deliv
 **Key finding:** Delivery mode is an SLA label, not an operational signal. Express promises 4.5 h but takes 6.2 h → 59% late rate by construction. The fix is contractual (reset SLA), not operational.
 
 ---
-
 ## How to Run
 
 ### Prerequisites
