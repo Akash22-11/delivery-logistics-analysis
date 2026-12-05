@@ -50,7 +50,6 @@ with open('notebooks/Delivery_Analysis_executed.ipynb', 'w') as f:
 Open `notebooks/Delivery_Analysis.html` in a browser for a rendered copy with all charts and outputs.
 
 ---
-
 ## Folder Structure
 
 ```
