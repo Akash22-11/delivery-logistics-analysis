@@ -114,6 +114,7 @@ delivery-logistics-analysis/
 
 ---
 
+
 ## Known Weaknesses (Checklist)
 
 See [WEAKNESSES_CHECKLIST.md](WEAKNESSES_CHECKLIST.md) for a detailed audit of remaining issues.
@@ -129,5 +130,4 @@ See [WEAKNESSES_CHECKLIST.md](WEAKNESSES_CHECKLIST.md) for a detailed audit of r
 ---
 
 ## License
-
 MIT — free to use, modify, distribute.
