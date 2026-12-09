@@ -43,6 +43,7 @@ with open('notebooks/Delivery_Analysis_executed.ipynb', 'w') as f:
     nbformat.write(nb, f)
 "
 ```
+
 **Important:** Run from the **project root** (`delivery-logistics-analysis/`) so relative paths (`data/raw/...`, `data/processed/...`) resolve correctly.
 
 ### View the HTML export
