@@ -24,7 +24,6 @@ This notebook performs a complete exploratory data analysis of a last-mile deliv
 ```bash
 pip install pandas numpy matplotlib seaborn scipy scikit-learn nbformat nbconvert
 ```
-
 ### Execute the notebook
 ```bash
 cd delivery-logistics-analysis
