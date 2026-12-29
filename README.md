@@ -106,10 +106,6 @@ delivery-logistics-analysis/
 ├── figures/                          # exported charts used in the report and slides
 │   ├── chart_01_cell_XX.png
 │   └── ...
-│
-├── presentation/
-│   └── Delivery_Logistics_Analytics.pptx
-│
 ├── requirements.txt
 └── README.md
 ```
