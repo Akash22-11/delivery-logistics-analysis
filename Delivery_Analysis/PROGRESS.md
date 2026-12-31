@@ -7,6 +7,7 @@
   Markdown section headers and one intro cell. Zero analysis code.
 - Verified: notebook is valid JSON and executes top-to-bottom with no errors (nbclient).
 
+
 ## TASK 1 — Section 2: Data Loading (2026-11-12)
 - Added imports + plotting theme cell (consistent seaborn style, 10-colour palette).
 - Added Markdown cell explaining why timestamp parsing was needed (epoch ns field = hours).
@@ -14,6 +15,7 @@
   `expected_time_hours` via `pd.to_datetime(...).astype('int64')`.
 - Output verified: both columns are now `int64` with values 0-24 (head shows 2, 6, 8, 9, 10, 16).
 - Notebook executes top-to-bottom with zero errors.
+
 
 ## TASK 2 — Section 3: Data Quality Audit (2026-11-12)
 - Inspect-only: no fixes applied. Sections 3.1-3.7 run the checks; 3.8 is the issue table.
@@ -32,6 +34,7 @@
 - Issue table written to the notebook with rows affected and proposed fixes.
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 3 — Section 4: Data Cleaning (2026-11-12)
 - Applied all decisions from the Section 3 table. Nothing dropped except `delivery_id`.
 - Dropped `delivery_id`, reset to a clean 0-based integer index.
@@ -44,6 +47,7 @@
 - Saved to `data/processed/delivery_clean.csv` (25,000 x 16 cols).
 - Notebook executes top-to-bottom with zero errors.
 
+
 ## TASK 4 — Section 5: Feature Engineering (2026-11-12)
 - Created `time_deviation_hours`, `cost_per_km`, `cost_per_kg`, `speed_kmph` (NaN on
   zero_time_flag rows), `weight_tier` (light/medium/heavy at 10/20 kg), `distance_band`
@@ -51,6 +55,7 @@
 - Verified: no infinite values in any feature; only 255 NaN in `speed_kmph` (by design).
 - Saved to `data/processed/delivery_features.csv` (25,000 x 22 cols).
 - Notebook executes top-to-bottom with zero errors.
+
 
 ## TASK 5 + 6 — Section 6: Univariate Analysis (2026-11-12)
 - Built all five questions (6.1-6.5) with one chart each + interpretation.
@@ -63,6 +68,7 @@
 - **Q5 rating:** mean 3.67, median 4, left-skewed; 5-star share 29.5%.
 - Fixed a bug where mean was printed as median (4.00 -> correct 3.67).
 - Notebook executes top-to-bottom with zero errors.
+
 
 ## TASK 7 — Section 7: Bivariate Analysis (2026-11-12)
 - Built all five questions (7.1-7.5) with one chart each + interpretation.
@@ -77,6 +83,7 @@
 - **7.5 cost vs distance:** r = 0.991 overall and per region, slope = 5.00 INR/km identically
   across regions -> **near-perfect correlation**, cost ~ base + 5.0 x distance.
 - Notebook executes top-to-bottom with zero errors.
+
 
 ## TASK 8 — Section 8: Multivariate Analysis (2026-11-12)
 - Built both questions with heatmaps.
